@@ -49,10 +49,6 @@ streamlit run app.py
 
 **Your app will open at:** `http://localhost:8501`
 
-## 🌐 Live Demo
-
-**Try it online:** [https://huggingface.co/spaces/imnikhilraj/iot-smart-building-rag](https://huggingface.co/spaces/imnikhilraj/iot-smart-building-rag)
-
 ## 🔧 How to Use
 
 ### Dashboard Tab
@@ -138,11 +134,6 @@ streamlit run app.py
 streamlit run app.py --server.port 8501 --server.address 0.0.0.0
 ```
 
-## 📞 Support
-
-- **GitHub Issues**: [Report bugs here](https://github.com/itsnewcoder/iot-smart-building-rag/issues)
-- **Live Demo**: [https://huggingface.co/spaces/imnikhilraj/iot-smart-building-rag](https://huggingface.co/spaces/imnikhilraj/iot-smart-building-rag)
-- **Source Code**: [https://github.com/itsnewcoder/iot-smart-building-rag](https://github.com/itsnewcoder/iot-smart-building-rag)
 
 
 
